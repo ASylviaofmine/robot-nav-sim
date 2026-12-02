@@ -10,6 +10,27 @@ Status: 🟢 **core complete** — planning, control, tracking, real-time replay
 
 ---
 
+## Relevance to my capstone project (2027)
+
+I am building a **tracked mobile robot with natural-language interaction** for my
+graduation project, and this simulator is the software half of it. Concretely, it
+already provides the two pieces the robot needs on the algorithmic side:
+
+| Capstone need | What this repo already gives |
+| --- | --- |
+| Path planning on a grid with obstacles | A-star over a 10x10 grid, written from scratch |
+| Closed-loop motion control + tracking | Go-to-goal feedback controller with measured tracking error |
+| Observability of the run | Deterministic replay, parameter sweeps, GIF export |
+| Reporting measured, not asserted | The same discipline I will apply to the real robot's odometry error |
+
+The hardware side (ESP32-S3, encoders, IMU, servo rail) is what I am building now;
+the planning-and-control layer above it is already validated here. The technical
+report under `docs/report/` was written to the same standard I intend for the
+capstone thesis - measured results, stated limitations, no numbers that were not
+actually produced by a run.
+
+---
+
 ## What this project is
 
 `robot-nav-sim` is a small simulator for the classic navigation problem: *given a map with obstacles, get a differential-drive robot from a start pose to a goal pose — safely, accurately and observably.*
