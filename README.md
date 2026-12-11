@@ -10,24 +10,30 @@ Status: 🟢 **core complete** — planning, control, tracking, real-time replay
 
 ---
 
-## Relevance to my capstone project (2027)
+## Relation to my graduation project (2027)
 
-I am building a **tracked mobile robot with natural-language interaction** for my
-graduation project, and this simulator is the software half of it. Concretely, it
-already provides the two pieces the robot needs on the algorithmic side:
+> **Status: planned, not yet built.** My graduation project is a **Coco-style
+> exploration robot** — a tracked platform with a sensor head, an expressive
+> display and a voice interface, so that a person can talk to it and it will
+> decide what to look at and how to move. The hardware design is still in
+> progress: the platform does not exist yet, and the exact sensing, actuation
+> and compute stack is still being chosen. What follows is therefore about
+> *method*, not about a finished machine.
 
-| Capstone need | What this repo already gives |
+This simulator is the software half of the planned project. Concretely, it
+already provides the pieces the robot needs on the algorithmic side:
+
+| Requirement | What this repo already gives |
 | --- | --- |
 | Path planning on a grid with obstacles | A-star over a 10x10 grid, written from scratch |
 | Closed-loop motion control + tracking | Go-to-goal feedback controller with measured tracking error |
 | Observability of the run | Deterministic replay, parameter sweeps, GIF export |
 | Reporting measured, not asserted | The same discipline I will apply to the real robot's odometry error |
 
-The hardware side (ESP32-S3, encoders, IMU, servo rail) is what I am building now;
-the planning-and-control layer above it is already validated here. The technical
-report under `docs/report/` was written to the same standard I intend for the
-capstone thesis - measured results, stated limitations, no numbers that were not
-actually produced by a run.
+The hardware side is what I am designing now; the planning-and-control layer
+above it is already validated here. The technical report under `docs/report/`
+was written to the same standard I intend for the graduation thesis - measured
+results, stated limitations, no numbers that were not actually produced by a run.
 
 ---
 
